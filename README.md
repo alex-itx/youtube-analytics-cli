@@ -14,4 +14,5 @@ CLI-приложение для построения отчётов по CSV-ф�
 
 ```bash
 python3 main.py --files examples/stats1.csv examples/stats2.csv --report clickbait
+```
 ![CLI output](docs/clickbait-report.png)
